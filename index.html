@@ -188,6 +188,10 @@ h3{font-size:26px;font-weight:700}
 .bcard .pr{margin-top:16px;display:flex;align-items:baseline;gap:8px;font-size:14px;color:#a9c4b2}
 .bcard .pr s{color:#e58a8a}
 .bcard .pr b{font-family:"Barlow Condensed";font-size:26px;color:var(--lime)}
+.bcard .slot.loaded,.bcard .slot img{border-radius:16px;overflow:hidden}
+
+/* 5-B motivação */
+.motiva-img{display:block;width:100%;max-width:480px;height:auto;margin:32px auto 0;border-radius:24px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 
 /* 9 oferta */
 .offer{max-width:540px;margin:44px auto 0;background:#fff;border-radius:26px;box-shadow:0 30px 70px rgba(6,48,27,.18);overflow:hidden;border:3px solid var(--cta)}
@@ -339,6 +343,9 @@ a,button{-webkit-tap-highlight-color:transparent}
   .bonus{margin-top:28px;gap:12px}
   .bcard{display:grid;grid-template-columns:96px 1fr;column-gap:14px;padding:14px;border-radius:16px}
   .bcard .slot{grid-row:1 / span 4;align-self:start;border-radius:10px;padding:6px}
+  .bcard .slot.loaded{padding:0}
+  .bcard .slot.loaded,.bcard .slot img{border-radius:12px}
+  .motiva-img{border-radius:18px;margin-top:24px}
   .bcard .slot .ph{font-size:0}.bcard .slot .ph b{font-size:15px;margin:0}
   .bcard .tagb{margin:0 0 6px;font-size:12px}
   .bcard h3{font-size:20px;margin-bottom:4px}
@@ -510,7 +517,6 @@ a,button{-webkit-tap-highlight-color:transparent}
           <li><span>Cartões de pergunta e resposta para <b>cada assunto que você estudou</b>.</span></li>
           <li><span>Você diz se acertou e a plataforma <b>calcula quando mostrar de novo</b>: o que você erra volta logo, e o que domina volta mais tarde.</span></li>
           <li><span>Todo dia abre a sua lista de <b>revisões de hoje</b>, sem precisar planejar nada.</span></li>
-          <li><span>O mesmo método usado no Anki, <b>já pronto para o edital de Campinas</b>.</span></li>
         </ul>
       </div>
     </div>
@@ -548,8 +554,12 @@ a,button{-webkit-tap-highlight-color:transparent}
   </div>
 </section>
 
-<!-- ===================== 5. DEPOIMENTOS ===================== -->
-<section class="mint">
+<!-- ===================== 5. DEPOIMENTOS =====================
+     DESATIVADA até termos depoimentos reais. Para voltar com ela:
+     1) salve os prints em img/14-depoimento-1.webp até img/17-depoimento-4.webp;
+     2) apague o atributo "hidden" da linha abaixo;
+     3) apague a seção "5-B. MOTIVAÇÃO" logo depois desta, se ela não for mais necessária. -->
+<section class="mint" data-depoimentos hidden>
   <div class="wrap">
     <span class="eyebrow">Depoimentos</span>
     <h2>Veja o que estão achando do Revisa Guarda</h2>
@@ -563,6 +573,17 @@ a,button{-webkit-tap-highlight-color:transparent}
       </div>
       <div class="car-nav"><button type="button" data-prev aria-label="Anterior">‹</button><button type="button" data-next aria-label="Próximo">›</button></div>
     </div>
+  </div>
+</section>
+
+<!-- ===================== 5-B. MOTIVAÇÃO (no lugar dos depoimentos) ===================== -->
+<section class="dark motiva">
+  <div class="wrap">
+    <span class="eyebrow">Guarda Municipal de Campinas</span>
+    <h2>Daqui a alguns meses, <span class="hl">essa farda pode ser sua.</span></h2>
+    <p class="lead">São 100 vagas. Quem estuda com método hoje chega em 21 de março pronto para conquistar uma delas.</p>
+    <img class="motiva-img" src="img/23-guarda.webp" alt="Guarda municipal fardado, em frente a uma viatura da Guarda Municipal." width="900" height="1200" loading="lazy" decoding="async">
+    <div class="cta-row"><a class="btn" href="#oferta">Quero conquistar minha vaga</a></div>
   </div>
 </section>
 
@@ -783,6 +804,7 @@ document.querySelectorAll("[data-days]").forEach(el => el.textContent = days);
 
 // espaços de imagem: mostram a imagem se o arquivo existir em /img, senão o aviso
 document.querySelectorAll(".slot").forEach(s => {
+  if (s.closest("[hidden]")) return; // seção desativada: não carrega as imagens
   const [id, desc] = (s.dataset.label || "").split("|");
   const img = new Image();
   img.alt = desc || "";
