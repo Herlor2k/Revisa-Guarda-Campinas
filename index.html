@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisa Guarda | Campinas — Plataforma de estudos para a Guarda Municipal de Campinas</title>
+<meta name="description" content="Todo o conteúdo do Edital nº 02/2026 da Guarda Municipal de Campinas numa plataforma: estude, faça simulados com nota e revise no tempo certo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#06301b;      /* fundo escuro */
+  --deep2:#064B28;     /* verde profundo */
+  --green:#13722F;     /* verde de borda */
+  --mint:#E8FAEB;      /* menta */
+  --lime:#95D34B;      /* acento */
+  --cta:#22c55e;       /* botão */
+  --cta-d:#16a34a;
+  --gold:#806300; --cream:#FFF5D3;
+  --ink:#142019; --muted:#4b5f53; --bg:#FAFCFA;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0;position:relative;overflow:hidden}
+@media(min-width:768px){section{padding:96px 0}}
+.dark{background:var(--deep);color:#fff}
+.mint{background:var(--mint)}
+.white{background:#fff}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+h1{font-size:clamp(40px,6.2vw,68px);font-weight:800}
+h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;text-align:center;max-width:860px;margin:0 auto}
+h3{font-size:26px;font-weight:700}
+.eyebrow{display:block;text-align:center;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+.dark .eyebrow{color:var(--lime)}
+.lead{text-align:center;max-width:640px;margin:16px auto 0;color:var(--muted);font-size:17px}
+.dark .lead{color:#c9dccf}
+.hl{color:var(--lime)}
+.hl-g{color:var(--green)}
+.center{text-align:center}
+
+/* botão */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cta);color:#04220f;font-weight:800;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:22px;letter-spacing:.02em;padding:18px 34px;border-radius:14px;text-decoration:none;box-shadow:0 8px 0 var(--cta-d),0 14px 30px rgba(34,197,94,.35);transition:transform .15s,box-shadow .15s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(4px);box-shadow:0 4px 0 var(--cta-d),0 8px 18px rgba(34,197,94,.3)}
+.btn.block{width:100%}
+.cta-row{margin-top:40px;text-align:center}
+.micro{font-size:13px;color:var(--muted);margin-top:14px}
+.dark .micro{color:#a9c4b2}
+
+/* espaço de imagem: troca sozinho pela imagem quando o arquivo existir em /img */
+.slot{position:relative;width:100%;aspect-ratio:var(--ar,4/3);border-radius:var(--r);overflow:hidden;background:repeating-linear-gradient(135deg,#dff3e4 0 14px,#d3ecd9 14px 28px);border:2px dashed #7fbf8f;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px}
+.dark .slot{background:repeating-linear-gradient(135deg,#0b3f24 0 14px,#0a3820 14px 28px);border-color:#2f8a4d}
+.slot .ph{font-size:13px;color:#2b5a3a;font-weight:600;max-width:320px}
+.slot .ph b{display:block;font-family:"Barlow Condensed";font-size:22px;letter-spacing:.04em;color:var(--green);margin-bottom:4px}
+.dark .slot .ph{color:#9cc9aa}.dark .slot .ph b{color:var(--lime)}
+.slot.loaded{background:none;border:0;padding:0}
+.slot img{width:100%;height:100%;object-fit:cover}
+.slot.contain img{object-fit:contain}
+
+/* marcação de dado a confirmar (remover antes de publicar) */
+.todo{background:#fff2a8;color:#5a4500;border-bottom:2px dashed #c79a00;padding:0 4px;border-radius:4px}
+
+/* topo */
+.topbar{background:var(--deep2);color:#e6f5ea;font-size:13px;text-align:center;padding:10px 16px;font-weight:600}
+.topbar strong{color:var(--lime)}
+
+/* 1 hero */
+.hero{padding:48px 0 72px;background:radial-gradient(900px 500px at 85% 20%,rgba(149,211,75,.16),transparent 60%),var(--deep)}
+.hero-grid{display:grid;gap:24px;align-items:center;grid-template-areas:"top" "media" "bottom"}
+.h-top{grid-area:top}.h-media{grid-area:media}.h-bottom{grid-area:bottom}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;grid-template-areas:"top media" "bottom media";column-gap:36px;row-gap:0}
+  .h-top{align-self:end}.h-bottom{align-self:start}
+}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:"Barlow Condensed";font-weight:800;font-size:20px;letter-spacing:.04em;margin-bottom:22px}
+.brand i{width:30px;height:30px;border-radius:8px;background:var(--lime);display:grid;place-items:center;color:var(--deep);font-style:normal;font-size:16px}
+.badge{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:rgba(149,211,75,.12);border:1px solid rgba(149,211,75,.35);color:#d8f3c0;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(149,211,75,.25)}
+.hero p.sub{font-size:18px;color:#cfe3d5;margin:20px 0 28px;max-width:540px}
+.hero p.sub b{color:#fff}
+.checks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;color:#cfe3d5}
+.checks li::before{content:"✓";color:var(--lime);font-weight:800;margin-right:6px}
+.countdown{margin-top:26px;display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 16px}
+.countdown .n{font-family:"Barlow Condensed";font-weight:800;font-size:40px;color:var(--lime);line-height:1}
+.countdown .t{font-size:13px;line-height:1.3;color:#cfe3d5}
+
+/* 2 comparação */
+.compare{max-width:760px;margin:44px auto 0;position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px rgba(6,48,27,.18);user-select:none;touch-action:pan-y}
+.compare .layer{position:absolute;inset:0}
+.compare .top{clip-path:inset(0 50% 0 0)}
+.compare .base{position:relative}
+.compare .slot{border-radius:0}
+.compare .tag{position:absolute;top:14px;z-index:3;font-family:"Barlow Condensed";font-weight:800;font-size:15px;letter-spacing:.06em;padding:6px 12px;border-radius:8px}
+.compare .tag.l{left:14px;background:#fff;color:#7a2d2d}
+.compare .tag.r{right:14px;background:var(--deep2);color:var(--lime)}
+.compare .handle{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:4;pointer-events:none}
+.compare .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--cta);color:#04220f;display:grid;place-items:center;font-weight:800;font-size:20px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5}
+.vs{display:grid;gap:14px;max-width:760px;margin:28px auto 0}
+@media(min-width:700px){.vs{grid-template-columns:1fr 1fr}}
+.vs div{background:#fff;border-radius:14px;padding:18px 20px;font-size:15px}
+.vs h4{font-family:"Barlow Condensed";text-transform:uppercase;font-size:18px;margin-bottom:8px}
+.vs .bad h4{color:#9b2c2c}.vs .good{border:2px solid var(--green)}.vs .good h4{color:var(--green)}
+.vs ul{list-style:none;display:grid;gap:6px}
+.vs .bad li::before{content:"✕ ";color:#b83b3b;font-weight:800}
+.vs .good li::before{content:"✓ ";color:var(--green);font-weight:800}
+
+/* 3 tour plataforma */
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:40px auto 28px}
+.tab{border:1px solid rgba(255,255,255,.2);background:transparent;color:#d6e9dc;font:700 15px Inter;padding:11px 18px;border-radius:999px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:var(--deep)}
+.panel{display:none;gap:32px;align-items:center}
+.panel.on{display:grid}
+@media(min-width:900px){.panel.on{grid-template-columns:1.25fr .75fr}}
+.panel ul{list-style:none;display:grid;gap:14px}
+.panel li{display:flex;gap:12px;color:#d6e9dc}
+.panel li b{color:#fff}
+.panel li::before{content:"";flex:0 0 22px;height:22px;border-radius:6px;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306301b' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:2px}
+.panel h3{color:var(--lime);margin-bottom:16px}
+.shots{display:grid;gap:12px}
+.shots.two{grid-template-columns:1fr 1fr}
+
+/* demo de revisão */
+.demo{max-width:620px;margin:56px auto 0;background:#fff;color:var(--ink);border-radius:22px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.demo .head{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.demo .head span:last-child{background:var(--mint);color:var(--green);padding:4px 10px;border-radius:999px}
+.demo .q{font-size:19px;font-weight:600;margin:18px 0}
+.demo .a{display:none;background:var(--cream);border-left:4px solid var(--gold);padding:14px 16px;border-radius:10px;font-size:15px;margin-bottom:16px}
+.demo.show .a{display:block}
+.demo .reveal{width:100%;border:0;background:var(--deep2);color:#fff;font:700 15px Inter;padding:14px;border-radius:12px;cursor:pointer}
+.demo.show .reveal{display:none}
+.demo .grades{display:none;grid-template-columns:repeat(4,1fr);gap:8px}
+.demo.show .grades{display:grid}
+.demo .grades button{border:1px solid #d8e6dc;background:#fff;border-radius:10px;padding:10px 4px;font:700 13px Inter;cursor:pointer;color:var(--ink)}
+.demo .grades button small{display:block;font-weight:500;color:var(--muted);font-size:11px;margin-top:2px}
+.demo .grades button:hover{border-color:var(--green);background:var(--mint)}
+.demo .msg{display:none;margin-top:14px;font-size:14px;color:var(--green);font-weight:600;text-align:center}
+.demo.done .msg{display:block}
+
+/* 4 onde estiver */
+.where{display:grid;gap:18px;margin-top:44px;grid-template-columns:1fr 1fr}
+@media(min-width:900px){.where{grid-template-columns:repeat(4,1fr)}}
+.where figcaption{margin-top:10px;font-weight:600;font-size:15px;text-align:center}
+
+/* 5 depoimentos */
+.carousel{position:relative;margin-top:44px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track>*{flex:0 0 min(300px,80%);scroll-snap-align:center}
+.car-nav{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.car-nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--green);background:#fff;color:var(--green);font-size:20px;font-weight:800;cursor:pointer}
+
+/* 6 módulos */
+.blocks{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);max-width:760px;margin:36px auto 0}
+@media(min-width:700px){.blocks{grid-template-columns:repeat(4,1fr)}}
+.blocks div{background:var(--deep2);color:#fff;border-radius:14px;padding:16px;text-align:center}
+.blocks b{display:block;font-family:"Barlow Condensed";font-size:38px;color:var(--lime);line-height:1}
+.blocks span{font-size:13px;color:#cfe3d5}
+.mods{display:grid;gap:12px;margin-top:28px}
+@media(min-width:640px){.mods{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.mods{grid-template-columns:repeat(3,1fr)}}
+.mod{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #d6e8db;border-radius:14px;padding:14px 16px}
+.mod .num{font-family:"Barlow Condensed";font-weight:800;font-size:13px;color:var(--green);background:var(--mint);border-radius:8px;padding:8px 9px;letter-spacing:.04em}
+.mod .nm{flex:1;font-weight:600;font-size:15px;line-height:1.3}
+.mod .ct{text-align:center;font-family:"Barlow Condensed";font-weight:800;font-size:24px;color:var(--deep2);line-height:1}
+.mod .ct small{display:block;font-size:10px;letter-spacing:.08em;color:var(--muted)}
+.foot-note{text-align:center;font-size:13px;color:var(--muted);margin-top:18px}
+
+/* 7 para quem */
+.who{display:grid;gap:14px;margin-top:44px;max-width:860px;margin-inline:auto}
+.who div{background:#fff;border-radius:16px;padding:22px 24px;border-left:6px solid var(--lime);box-shadow:0 6px 20px rgba(6,48,27,.06)}
+.who h3{font-size:24px;color:var(--deep2);margin-bottom:6px}
+.who p{color:var(--muted)}
+
+/* 8 bônus */
+.bonus{display:grid;gap:20px;margin-top:44px}
+@media(min-width:700px){.bonus{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.bonus{grid-template-columns:repeat(4,1fr)}}
+.bcard{background:rgba(255,255,255,.05);border:1px solid rgba(149,211,75,.25);border-radius:20px;padding:18px;display:flex;flex-direction:column}
+.bcard .tagb{font-family:"Barlow Condensed";font-weight:800;color:var(--deep);background:var(--lime);align-self:flex-start;padding:4px 10px;border-radius:6px;font-size:14px;letter-spacing:.06em;margin:16px 0 10px}
+.bcard h3{font-size:24px;margin-bottom:8px}
+.bcard p{color:#cfe3d5;font-size:14.5px;flex:1}
+.bcard .pr{margin-top:16px;display:flex;align-items:baseline;gap:8px;font-size:14px;color:#a9c4b2}
+.bcard .pr s{color:#e58a8a}
+.bcard .pr b{font-family:"Barlow Condensed";font-size:26px;color:var(--lime)}
+
+/* 9 oferta */
+.offer{max-width:540px;margin:44px auto 0;background:#fff;border-radius:26px;box-shadow:0 30px 70px rgba(6,48,27,.18);overflow:hidden;border:3px solid var(--cta)}
+.offer .ribbon{background:var(--deep2);color:var(--lime);text-align:center;font-family:"Barlow Condensed";font-weight:800;letter-spacing:.08em;padding:12px;font-size:16px}
+.offer .in{padding:26px}
+.offer h4{font-weight:700;margin:22px 0 10px}
+.offer ul{list-style:none;display:grid;gap:10px}
+.offer li{display:flex;justify-content:space-between;gap:10px;font-size:15px;border-bottom:1px dashed #dbe8df;padding-bottom:9px}
+.offer li span::before{content:"✓ ";color:var(--green);font-weight:800}
+.offer li em{font-style:normal;font-weight:800;color:var(--green);font-size:13px}
+.offer .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.offer .chips span{font-size:12.5px;font-weight:600;background:var(--mint);color:var(--deep2);padding:6px 10px;border-radius:999px}
+.price{text-align:center;margin:26px 0 20px}
+.price .from{color:var(--muted)}
+.price .from s{color:#b83b3b}
+.price .big{font-family:"Barlow Condensed";font-weight:800;color:var(--deep2);font-size:96px;line-height:1;display:flex;justify-content:center;align-items:flex-start;gap:6px}
+.price .big small{font-size:32px;margin-top:14px}
+.price .inst{font-size:15px;color:var(--muted)}
+.offer .deliv{text-align:center;font-size:14px;color:var(--muted);margin-top:14px}
+
+/* 10 garantia */
+.guar{display:grid;gap:30px;align-items:center;max-width:860px;margin:0 auto}
+@media(min-width:760px){.guar{grid-template-columns:220px 1fr}}
+.seal{width:220px;height:auto;margin:0 auto;filter:drop-shadow(0 18px 30px rgba(6,48,27,.25))}
+.guar h2{text-align:left;margin:0}
+.guar p{color:var(--muted);font-size:17px;margin-top:14px}
+
+/* 11 passos */
+.steps{display:grid;gap:18px;margin-top:44px}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--mint);border-radius:20px;padding:26px}
+.step .n{width:46px;height:46px;border-radius:12px;background:var(--deep2);color:var(--lime);font-family:"Barlow Condensed";font-weight:800;font-size:26px;display:grid;place-items:center;margin-bottom:14px}
+.step h3{font-size:24px;color:var(--deep2);margin-bottom:6px}
+.step p{color:var(--muted)}
+
+/* 12 remuneração */
+.pay{max-width:640px;margin:44px auto 0;background:#fff;color:var(--ink);border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.pay .ph{background:var(--mint);padding:14px 22px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);display:flex;justify-content:space-between}
+.pay .val{padding:26px 22px 8px;text-align:center}
+.pay .val small{display:block;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.pay .val b{font-family:"Barlow Condensed";font-size:clamp(54px,10vw,80px);color:var(--deep2);line-height:1.05}
+.pay .val p{color:var(--muted);font-size:15px}
+.pay dl{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#e3eee6;margin-top:18px}
+.pay dl div{background:#fff;padding:14px 22px}
+.pay dt{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+.pay dd{font-weight:700;margin-top:2px}
+.pay .disc{font-size:12.5px;color:var(--muted);padding:16px 22px;background:#f6faf7}
+.urg{max-width:680px;margin:36px auto 0;text-align:center;font-size:19px;color:#e2f0e6}
+.urg b{color:var(--lime)}
+.mini-offer{max-width:440px;margin:34px auto 0;background:rgba(255,255,255,.06);border:1px solid rgba(149,211,75,.35);border-radius:22px;padding:24px;text-align:center}
+.mini-offer .lbl{font-family:"Barlow Condensed";font-weight:800;letter-spacing:.08em;color:var(--lime)}
+.mini-offer .p{font-family:"Barlow Condensed";font-weight:800;font-size:72px;line-height:1;margin:6px 0 16px}
+.mini-offer .p small{font-size:28px;vertical-align:top}
+.mini-offer ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#cfe3d5;margin-top:16px}
+.mini-offer li::before{content:"✓ ";color:var(--lime)}
+
+/* 13 faq */
+.faq{max-width:780px;margin:40px auto 0;display:grid;gap:10px}
+.faq details{background:var(--bg);border:1px solid #dbe8df;border-radius:14px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:24px;color:var(--green);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:18px;color:var(--muted)}
+
+footer{background:var(--deep);color:#8fae9a;font-size:13px;text-align:center;padding:36px 20px}
+footer b{color:#d6e9dc}
+
+/* ===================== MOBILE ===================== */
+.show-sm{display:none}
+.more{display:none}
+.sticky{display:none}
+a,button{-webkit-tap-highlight-color:transparent}
+
+@media(max-width:767px){
+  .hide-sm{display:none}.show-sm{display:inline}
+  body{font-size:16px}
+  section{padding:56px 0}
+  .wrap{width:calc(100% - 32px)}
+  h2{font-size:clamp(30px,8.6vw,38px)}
+  h3{font-size:23px}
+  .lead{font-size:16px;margin-top:12px}
+  .eyebrow{font-size:12px;margin-bottom:10px}
+  .cta-row{margin-top:32px}
+
+  /* botão: largura total, uma linha */
+  .btn{width:100%;font-size:clamp(17px,5.2vw,20px);padding:17px 16px;text-wrap:balance;line-height:1.1}
+
+  /* topo */
+  .topbar{font-size:12px;padding:8px 12px}
+  .hero{padding:24px 0 48px}
+  .brand{font-size:16px;margin-bottom:14px}.brand i{width:26px;height:26px;font-size:14px}
+  .badge{font-size:11.5px;padding:6px 12px;margin-bottom:14px}
+  h1{font-size:clamp(33px,10vw,42px)}
+  .hero p.sub{font-size:16px;margin:14px 0 0}
+  .hero-grid{gap:18px}
+  .h-media .slot{aspect-ratio:16/10}
+  .checks{justify-content:center;gap:6px 14px;font-size:13px;margin-top:14px}
+  .countdown{display:flex;justify-content:center;margin-top:18px}
+
+  /* comparação */
+  .compare{margin-top:28px;border-radius:14px}
+  .compare .tag{font-size:12px;padding:5px 8px;top:10px}
+  .compare .tag.l{left:10px}.compare .tag.r{right:10px}
+  .compare .handle::after{width:42px;height:42px}
+  .vs{margin-top:20px;gap:10px}
+  .vs div{padding:16px}
+
+  /* abas: uma linha que rola */
+  .tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:28px -16px 22px;padding:0 16px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;font-size:14px;padding:11px 16px}
+  .panel{gap:22px}
+  .panel h3{margin-bottom:12px}
+  .panel ul{gap:12px}
+  .panel li{font-size:15px}
+  .shots.two{gap:10px}
+  .demo{margin-top:36px;padding:20px;border-radius:18px}
+  .demo .q{font-size:17px}
+  .demo .grades button{padding:12px 2px;font-size:12.5px}
+
+  /* onde estiver */
+  .where{margin-top:28px;gap:12px}
+  .where figcaption{font-size:13px;margin-top:8px}
+
+  /* depoimentos */
+  .carousel{margin-top:28px}
+  .track{gap:12px;margin:0 -16px;padding:0 16px 10px}
+  .track>*{flex-basis:72%}
+
+  /* módulos: começa com 6 e abre o resto */
+  .blocks{margin-top:24px;gap:8px}
+  .blocks div{padding:12px 10px}
+  .blocks b{font-size:32px}
+  .blocks span{font-size:12px}
+  .mods{margin-top:16px;gap:8px}
+  .mod{padding:12px}
+  .mod .nm{font-size:14px}
+  .mods.collapsed .mod:nth-child(n+7){display:none}
+  .more{display:block;margin:14px auto 0;background:none;border:2px solid var(--green);color:var(--green);font:700 15px Inter;padding:12px 22px;border-radius:999px;cursor:pointer}
+
+  /* para quem é */
+  .who{margin-top:28px;gap:10px}
+  .who div{padding:18px}
+  .who h3{font-size:22px}
+  .who p{font-size:15px}
+
+  /* bônus: capa ao lado do texto */
+  .bonus{margin-top:28px;gap:12px}
+  .bcard{display:grid;grid-template-columns:96px 1fr;column-gap:14px;padding:14px;border-radius:16px}
+  .bcard .slot{grid-row:1 / span 4;align-self:start;border-radius:10px;padding:6px}
+  .bcard .slot .ph{font-size:0}.bcard .slot .ph b{font-size:15px;margin:0}
+  .bcard .tagb{margin:0 0 6px;font-size:12px}
+  .bcard h3{font-size:20px;margin-bottom:4px}
+  .bcard p{font-size:14px}
+  .bcard .pr{margin-top:8px}
+  .bcard .pr b{font-size:22px}
+
+  /* oferta */
+  .offer{margin-top:28px;border-radius:20px}
+  .offer .in{padding:20px}
+  .offer .ribbon{font-size:14px;padding:10px}
+  .offer li{font-size:14.5px}
+  .price{margin:22px 0 18px}
+  .price .big{font-size:84px}
+
+  /* garantia */
+  .guar{gap:20px;text-align:center}
+  .guar h2,.guar .eyebrow{text-align:center!important}
+  .seal{width:170px}
+  .guar p{font-size:16px}
+
+  /* passos */
+  .steps{margin-top:28px;gap:10px}
+  .step{padding:18px;display:grid;grid-template-columns:44px 1fr;column-gap:14px}
+  .step .n{grid-row:span 2;margin:0;width:44px;height:44px;font-size:22px}
+  .step h3{font-size:21px;margin-bottom:2px}
+  .step p{font-size:15px}
+
+  /* remuneração */
+  .pay{margin-top:28px;border-radius:18px}
+  .pay .ph{padding:12px 16px;font-size:10.5px;gap:8px}
+  .pay .val{padding:20px 16px 4px}
+  .pay dl div{padding:12px 16px}
+  .pay dd{font-size:14.5px}
+  .pay .disc{padding:14px 16px}
+  .urg{font-size:17px;margin-top:28px}
+  .mini-offer{margin-top:26px;padding:20px}
+
+  /* faq */
+  .faq{margin-top:28px;gap:8px}
+  .faq details{padding:0 16px}
+  .faq summary{padding:16px 28px 16px 0;font-size:15.5px}
+  .faq details p{font-size:15px}
+
+  /* barra de compra fixa */
+  .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;gap:12px;background:rgba(6,48,27,.97);backdrop-filter:blur(8px);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s ease}
+  .sticky.on{transform:none}
+  .sticky .sp{color:#fff;line-height:1.1;white-space:nowrap}
+  .sticky .sp small{display:block;font-size:11px;color:#a9c4b2}
+  .sticky .sp b{font-family:"Barlow Condensed";font-size:26px;color:var(--lime)}
+  .sticky .btn{flex:1;width:auto;font-size:17px;padding:13px 10px;box-shadow:0 4px 0 var(--cta-d)}
+  footer{padding-bottom:96px}
+}
+@media(max-width:350px){
+  .bcard{grid-template-columns:76px 1fr}
+  .sticky .sp small{display:none}
+  .pay dl{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><span class="hide-sm">Edital nº 02/2026 publicado · Vunesp · </span><span class="show-sm">Edital publicado · </span><strong>Prova em 21/03/2027</strong></div>
+
+<main>
+
+<!-- ===================== 1. HERO ===================== -->
+<section class="hero dark">
+  <div class="wrap hero-grid">
+    <div class="h-top">
+      <div class="brand"><i>▤</i> REVISA GUARDA | CAMPINAS</div>
+      <div class="badge"><span class="dot"></span> Guarda Municipal – 3ª Classe · Edital nº 02/2026</div>
+      <h1>Domine os assuntos da prova da <span class="hl">GCM de Campinas</span> e garanta uma das 100 vagas que pagam <span class="hl">R$ 5.946,73 por mês</span></h1>
+      <p class="sub">Todo o conteúdo do edital numa <b>plataforma de estudos</b>: aprenda com mapas mentais, faça <b>simulados com nota no padrão Vunesp</b> e revise no momento certo para não esquecer.</p>
+    </div>
+    <div class="h-media">
+      <div class="slot contain" data-src="img/01-hero-mockup.webp" style="--ar:4/3" data-label="IMG 01|Mockup da plataforma em notebook, celular e tablet, com a marca Revisa Guarda | Campinas. Fundo transparente."></div>
+    </div>
+    <div class="h-bottom">
+      <a class="btn" href="#oferta">Quero começar minha preparação</a>
+      <ul class="checks">
+        <li>Acesso imediato</li>
+        <li>Garantia de 7 dias</li>
+        <li>Atualizado conforme retificações do edital</li>
+      </ul>
+      <div class="countdown"><span class="n" data-days>—</span><span class="t">dias até a prova<br>de 21/03/2027</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2. APOSTILA x PLATAFORMA ===================== -->
+<section class="mint">
+  <div class="wrap">
+    <span class="eyebrow">Apostila x Revisa Guarda</span>
+    <h2>O mesmo conteúdo do edital. <span class="hl-g">Uma fração do tempo.</span></h2>
+    <p class="lead">Arraste e compare.</p>
+
+    <div class="compare" data-compare>
+      <div class="base"><div class="slot" data-src="img/03-plataforma-mapa.webp" style="--ar:4/5" data-label="IMG 03|O mesmo trecho da Lei 13.022/2014 na plataforma, como mapa mental verde, em blocos e cores."></div></div>
+      <div class="layer top"><div class="slot" data-src="img/02-apostila.webp" style="--ar:4/5" data-label="IMG 02|Página de apostila com a Lei 13.022/2014 (Estatuto das Guardas) em texto corrido, cinza e cansativo."></div></div>
+      <span class="tag l">APOSTILA TRADICIONAL</span>
+      <span class="tag r">REVISA GUARDA</span>
+      <div class="handle"></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Comparar apostila e plataforma">
+    </div>
+
+    <div class="vs">
+      <div class="bad"><h4>Estudando por apostila</h4><ul><li>Centenas de páginas de texto corrido</li><li>Você não sabe se aprendeu até chegar à prova</li><li>Semanas depois, esquece o que leu</li></ul></div>
+      <div class="good"><h4>Estudando no Revisa Guarda</h4><ul><li>Um assunto por mapa, direto ao ponto</li><li>Simulado com nota mostra onde você erra</li><li>A revisão te avisa a hora de rever cada assunto</li></ul></div>
+    </div>
+    <div class="cta-row"><a class="btn" href="#oferta">Quero estudar do jeito certo</a></div>
+  </div>
+</section>
+
+<!-- ===================== 3. POR DENTRO DA PLATAFORMA ===================== -->
+<section class="dark">
+  <div class="wrap">
+    <span class="eyebrow">Por dentro da plataforma</span>
+    <h2>Veja como é a plataforma que você vai usar na sua preparação</h2>
+    <p class="lead">Três ferramentas num só lugar: estudar, testar e revisar.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="0">1 · Conteúdo do edital</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="1">2 · Simulados com nota</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="2">3 · Revisão inteligente</button>
+    </div>
+
+    <div class="panel on" data-panel="0">
+      <div class="shots two">
+        <div class="slot" data-src="img/04-tela-conteudo.webp" style="--ar:9/16" data-label="IMG 04|Tela do celular: lista dos 21 módulos com barra de progresso."></div>
+        <div class="slot" data-src="img/05-tela-mapa.webp" style="--ar:9/16" data-label="IMG 05|Tela do celular: um mapa mental aberto (ex.: Estatuto das Guardas)."></div>
+      </div>
+      <div>
+        <h3>Todo o Anexo I, organizado</h3>
+        <ul>
+          <li><span><b>21 módulos e 97 mapas mentais</b> cobrindo todos os assuntos da prova objetiva.</span></li>
+          <li><span>Cada mapa tem <b>versão em texto</b> para ler no celular, com zoom e navegação entre mapas.</span></li>
+          <li><span>Leis com a <b>redação em vigor</b> na data do edital, com números, condições e exceções.</span></li>
+          <li><span>Barra de progresso: você sempre sabe <b>o que falta estudar</b>.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="1">
+      <div class="shots two">
+        <div class="slot" data-src="img/06-tela-simulado.webp" style="--ar:9/16" data-label="IMG 06|Tela do celular: questão de simulado com 5 alternativas (A a E) e cronômetro."></div>
+        <div class="slot" data-src="img/07-tela-resultado.webp" style="--ar:9/16" data-label="IMG 07|Tela do celular: resultado do simulado com nota e acertos por matéria."></div>
+      </div>
+      <div>
+        <h3>Treine como vai ser no dia</h3>
+        <ul>
+          <li><span>Simulados com <b>50 questões e 5 alternativas</b>, no formato da prova da Vunesp.</span></li>
+          <li><span>Mesma divisão da prova: <b>12 de Português, 6 de Matemática e Lógica, 2 de Legislação Municipal e 30 de Conhecimentos Específicos</b>.</span></li>
+          <li><span>Ao terminar, você recebe a <b>nota e o desempenho por matéria</b>.</span></li>
+          <li><span>Cada questão tem <b>resposta comentada</b>, para você entender o erro.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="2">
+      <div class="shots two">
+        <div class="slot" data-src="img/08-tela-revisao.webp" style="--ar:9/16" data-label="IMG 08|Tela do celular: cartão de revisão com pergunta e botões Errei / Difícil / Bom / Fácil."></div>
+        <div class="slot" data-src="img/09-tela-agenda.webp" style="--ar:9/16" data-label="IMG 09|Tela do celular: painel 'Revisões de hoje' com a contagem de cartões por matéria."></div>
+      </div>
+      <div>
+        <h3>Repetição espaçada: nunca mais esqueça</h3>
+        <ul>
+          <li><span>Cartões de pergunta e resposta para <b>cada assunto que você estudou</b>.</span></li>
+          <li><span>Você diz se acertou e a plataforma <b>calcula quando mostrar de novo</b>: o que você erra volta logo, e o que domina volta mais tarde.</span></li>
+          <li><span>Todo dia abre a sua lista de <b>revisões de hoje</b>, sem precisar planejar nada.</span></li>
+          <li><span>O mesmo método usado no Anki, <b>já pronto para o edital de Campinas</b>.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="demo" data-demo>
+      <div class="head"><span>Experimente · cartão de revisão</span><span>Português · Módulo 01</span></div>
+      <p class="q">A biblioteca fecha às 18h. Os empréstimos vão até 17h30. Dá para pegar um livro emprestado às 17h45?</p>
+      <div class="a"><b>Não.</b> A biblioteca ainda está aberta, mas o prazo de empréstimo já terminou. Na interpretação de texto, confira sempre a condição exata que o enunciado dá.</div>
+      <button class="reveal" type="button">Mostrar resposta</button>
+      <div class="grades">
+        <button type="button" data-g="em 10 min">Errei<small>10 min</small></button>
+        <button type="button" data-g="amanhã">Difícil<small>1 dia</small></button>
+        <button type="button" data-g="em 3 dias">Bom<small>3 dias</small></button>
+        <button type="button" data-g="em 7 dias">Fácil<small>7 dias</small></button>
+      </div>
+      <p class="msg">Pronto! Esse cartão volta <span data-when></span>. É assim que a revisão funciona na plataforma.</p>
+    </div>
+
+    <div class="cta-row"><a class="btn" href="#oferta">Quero acessar a plataforma</a></div>
+  </div>
+</section>
+
+<!-- ===================== 4. ESTUDE ONDE ESTIVER ===================== -->
+<section class="white">
+  <div class="wrap">
+    <span class="eyebrow">Do seu jeito</span>
+    <h2>Estude onde estiver</h2>
+    <p class="lead">A plataforma abre no navegador do celular, do tablet ou do computador. Não precisa instalar nada, e o seu progresso fica salvo.</p>
+    <div class="where">
+      <figure><div class="slot" data-src="img/10-uso-onibus.webp" style="--ar:4/5" data-label="IMG 10|Pessoa revisando cartões no celular dentro do ônibus."></div><figcaption>No celular, no caminho do trabalho</figcaption></figure>
+      <figure><div class="slot" data-src="img/11-uso-tablet.webp" style="--ar:4/5" data-label="IMG 11|Tablet no colo, no sofá, com um mapa mental aberto."></div><figcaption>No tablet, no conforto de casa</figcaption></figure>
+      <figure><div class="slot" data-src="img/12-uso-almoco.webp" style="--ar:4/5" data-label="IMG 12|Notebook com um simulado aberto ao lado de uma marmita, no intervalo do almoço."></div><figcaption>No intervalo do almoço</figcaption></figure>
+      <figure><div class="slot" data-src="img/13-uso-noite.webp" style="--ar:4/5" data-label="IMG 13|Pessoa à noite, depois do trabalho, estudando no computador com luz de mesa."></div><figcaption>À noite, depois do trabalho</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 5. DEPOIMENTOS ===================== -->
+<section class="mint">
+  <div class="wrap">
+    <span class="eyebrow">Depoimentos</span>
+    <h2>Veja o que estão achando do Revisa Guarda</h2>
+    <p class="lead">Feedbacks de quem está se preparando para a Guarda Municipal de Campinas.</p>
+    <div class="carousel">
+      <div class="track" data-track>
+        <div class="slot contain" data-src="img/14-depoimento-1.webp" style="--ar:9/16" data-label="IMG 14|Print real de depoimento no WhatsApp (1)."></div>
+        <div class="slot contain" data-src="img/15-depoimento-2.webp" style="--ar:9/16" data-label="IMG 15|Print real de depoimento no WhatsApp (2)."></div>
+        <div class="slot contain" data-src="img/16-depoimento-3.webp" style="--ar:9/16" data-label="IMG 16|Print real de depoimento no WhatsApp (3)."></div>
+        <div class="slot contain" data-src="img/17-depoimento-4.webp" style="--ar:9/16" data-label="IMG 17|Print real de depoimento no WhatsApp (4)."></div>
+      </div>
+      <div class="car-nav"><button type="button" data-prev aria-label="Anterior">‹</button><button type="button" data-next aria-label="Próximo">›</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6. DISCIPLINAS E MÓDULOS ===================== -->
+<section class="white">
+  <div class="wrap">
+    <span class="eyebrow">Disciplinas e módulos</span>
+    <h2>21 módulos e 97 mapas mentais para a Guarda Municipal de Campinas</h2>
+    <p class="lead">Organizados pelo Anexo I do Edital nº 02/2026, na ordem em que a prova cobra.</p>
+
+    <div class="blocks">
+      <div><b>12</b><span>questões de Língua Portuguesa</span></div>
+      <div><b>6</b><span>de Matemática e Raciocínio Lógico</span></div>
+      <div><b>2</b><span>de Legislação Municipal</span></div>
+      <div><b>30</b><span>de Conhecimentos Específicos</span></div>
+    </div>
+
+    <div class="mods collapsed" data-mods></div>
+    <button class="more" type="button" data-more>Ver os 21 módulos ↓</button>
+    <p class="foot-note">Cada módulo também tem questões de simulado e cartões de revisão.</p>
+  </div>
+</section>
+
+<!-- ===================== 7. PARA QUEM É ===================== -->
+<section class="mint">
+  <div class="wrap">
+    <span class="eyebrow">Para quem é</span>
+    <h2>O Revisa Guarda é para você que…</h2>
+    <div class="who">
+      <div><h3>Trabalha o dia todo e só sobra a noite.</h3><p>Chega cansado, abre a apostila e não rende. Aqui, um mapa e 10 cartões de revisão levam 15 minutos, e esses 15 minutos já contam.</p></div>
+      <div><h3>Nunca estudou para concurso.</h3><p>Não sabe por onde começar. A plataforma segue a ordem do edital e mostra o próximo passo. Você só precisa abrir o primeiro módulo.</p></div>
+      <div><h3>Já estudou, mas esquece tudo.</h3><p>Leu, grifou e, semanas depois, parece que nunca viu. A revisão espaçada traz cada assunto de volta pouco antes de você esquecer.</p></div>
+      <div><h3>Não sabe se está pronto.</h3><p>Estuda, estuda e não tem ideia de como iria na prova. O simulado com nota mostra exatamente quais matérias estão fracas.</p></div>
+      <div><h3>Quer a vaga e sabe que o tempo está correndo.</h3><p>O edital saiu e a prova é em 21 de março. Quem começa hoje chega ao dia da prova revisando. Quem deixa para depois chega correndo atrás.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn" href="#oferta">Esse material é para mim</a></div>
+  </div>
+</section>
+
+<!-- ===================== 8. BÔNUS ===================== -->
+<section class="dark">
+  <div class="wrap">
+    <span class="eyebrow">Incluídos na sua compra</span>
+    <h2>E você ainda leva <span class="hl">4 bônus</span></h2>
+    <div class="bonus">
+      <div class="bcard">
+        <div class="slot" data-src="img/18-bonus-1.webp" style="--ar:3/4" data-label="IMG 18|Capa do bônus 01: Atualização por Retificação."></div>
+        <span class="tagb">BÔNUS 01</span>
+        <h3>Atualização por Retificação</h3>
+        <p>Se a Vunesp publicar uma retificação do edital, o conteúdo da plataforma é atualizado. Você não paga nada a mais.</p>
+        <div class="pr">De <s>R$ 47</s> por <b>GRÁTIS</b></div>
+      </div>
+      <div class="bcard">
+        <div class="slot" data-src="img/19-bonus-2.webp" style="--ar:3/4" data-label="IMG 19|Capa do bônus 02: Cronograma até a Prova."></div>
+        <span class="tagb">BÔNUS 02</span>
+        <h3>Cronograma até a Prova</h3>
+        <p>O que estudar em cada semana até 21 de março, pensado para quem tem pouco tempo por dia.</p>
+        <div class="pr">De <s>R$ 37</s> por <b>GRÁTIS</b></div>
+      </div>
+      <div class="bcard">
+        <div class="slot" data-src="img/20-bonus-3.webp" style="--ar:3/4" data-label="IMG 20|Capa do bônus 03: 97 Mapas em PDF para Imprimir."></div>
+        <span class="tagb">BÔNUS 03</span>
+        <h3>97 Mapas em PDF para Imprimir</h3>
+        <p>Todos os mapas mentais em A4, para imprimir, colar na parede e revisar longe da tela.</p>
+        <div class="pr">De <s>R$ 47</s> por <b>GRÁTIS</b></div>
+      </div>
+      <div class="bcard">
+        <div class="slot" data-src="img/21-bonus-4.webp" style="--ar:3/4" data-label="IMG 21|Capa do bônus 04: Raio-X da Vunesp."></div>
+        <span class="tagb">BÔNUS 04</span>
+        <h3>Raio-X da Vunesp</h3>
+        <p>Como a banca costuma cobrar cada assunto, as pegadinhas mais comuns e como ganhar tempo nas 3 horas de prova.</p>
+        <div class="pr">De <s>R$ 27</s> por <b>GRÁTIS</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 9. OFERTA ===================== -->
+<section class="mint" id="oferta">
+  <div class="wrap">
+    <span class="eyebrow">Oferta</span>
+    <h2>Comece sua preparação para a Guarda Municipal de Campinas</h2>
+    <div class="offer">
+      <div class="ribbon">OFERTA DE LANÇAMENTO · GCM CAMPINAS 2027</div>
+      <div class="in">
+        <div class="slot contain" data-src="img/22-oferta-kit.webp" style="--ar:16/10" data-label="IMG 22|Mockup completo: plataforma em notebook e celular + as 4 capas dos bônus."></div>
+        <h4>O que você recebe:</h4>
+        <ul>
+          <li><span>Plataforma Revisa Guarda: 21 módulos e 97 mapas</span></li>
+          <li><span>Simulados com nota no padrão Vunesp</span></li>
+          <li><span>Revisão espaçada com cartões</span></li>
+          <li><span>Atualização por Retificação</span><em>GRÁTIS</em></li>
+          <li><span>Cronograma até a Prova</span><em>GRÁTIS</em></li>
+          <li><span>97 Mapas em PDF para Imprimir</span><em>GRÁTIS</em></li>
+          <li><span>Raio-X da Vunesp</span><em>GRÁTIS</em></li>
+        </ul>
+        <div class="chips"><span>Acesso imediato</span><span>Sem mensalidade</span><span>Garantia de 7 dias</span></div>
+        <div class="price">
+          <div class="from">De <s>R$ 197</s> por só</div>
+          <div class="big"><small>R$</small>47</div>
+          <div class="inst">pagamento único, sem mensalidade</div>
+        </div>
+        <a class="btn block buy" href="#">Quero sair na frente da concorrência</a>
+        <p class="deliv">📲 Você recebe o acesso no e-mail e no WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 10. GARANTIA ===================== -->
+<section class="white">
+  <div class="wrap guar">
+    <img class="seal" src="img/selo-garantia-7-dias.webp" alt="Selo de garantia incondicional de 7 dias" width="800" height="800" loading="lazy" decoding="async">
+    <div>
+      <span class="eyebrow" style="text-align:left">Garantia de 7 dias</span>
+      <h2>O risco é todo nosso.</h2>
+      <p>Entre na plataforma, estude os mapas, faça um simulado e use a revisão. Se não gostar, peça o reembolso em até 7 dias e receba 100% do valor de volta. Sem perguntas e sem burocracia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 11. 3 PASSOS ===================== -->
+<section class="white" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Acesso imediato</span>
+    <h2>Em 3 passos, você já está estudando hoje</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Garanta seu acesso.</h3><p>Clique no botão e finalize o pagamento em ambiente seguro.</p></div>
+      <div class="step"><div class="n">2</div><h3>Receba seu login.</h3><p>Logo após a confirmação do pagamento, o acesso à plataforma chega no seu e-mail e no seu WhatsApp.</p></div>
+      <div class="step"><div class="n">3</div><h3>Comece a estudar.</h3><p>Entre pelo celular ou pelo computador, abra o Módulo 01 e faça sua primeira revisão. Hoje mesmo você já sai na frente.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 12. CARREIRA E REMUNERAÇÃO ===================== -->
+<section class="dark">
+  <div class="wrap">
+    <span class="eyebrow">Carreira e remuneração</span>
+    <h2>Um guarda municipal de Campinas começa ganhando isso por mês</h2>
+    <p class="lead">Valores do Edital nº 02/2026, publicado em 11/11/2026.</p>
+
+    <div class="pay">
+      <div class="ph"><span>Remuneração inicial</span><span>Edital nº 02/2026</span></div>
+      <div class="val">
+        <small>Por mês, já no primeiro mês</small>
+        <b>R$ 5.946,73</b>
+        <p>Mais de 3,5 vezes o salário mínimo de 2026 (R$ 1.621).</p>
+      </div>
+      <dl>
+        <div><dt>Vencimento-base</dt><dd>R$ 3.796,61</dd></div>
+        <div><dt>Auxílio-alimentação</dt><dd>R$ 2.150,12</dd></div>
+        <div><dt>Cargo</dt><dd>Guarda Municipal – 3ª Classe</dd></div>
+        <div><dt>Jornada</dt><dd>Até 180 horas mensais, em escala</dd></div>
+        <div><dt>Vagas</dt><dd>100 (15% para mulheres)</dd></div>
+        <div><dt>Escolaridade</dt><dd>Ensino médio + CNH B</dd></div>
+      </dl>
+      <p class="disc">Soma do vencimento-base com o auxílio-alimentação ou refeição informados no edital para o início da carreira. Não inclui adicionais nem progressões. Confira os valores no edital oficial.</p>
+    </div>
+
+    <p class="urg">São só 100 vagas, e elas vão ser disputadas. Faltam <b><span data-days>—</span> dias</b> para a prova. Quem começar agora vai chegar ao dia 21 de março revisando. Quem esperar vai chegar correndo atrás.</p>
+
+    <div class="mini-offer">
+      <div class="lbl">PLATAFORMA + 4 BÔNUS</div>
+      <div class="p"><small>R$</small>47</div>
+      <a class="btn block buy" href="#">Quero sair na frente agora</a>
+      <ul><li>Acesso imediato</li><li>Pagamento único</li><li>Garantia de 7 dias</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 13. FAQ ===================== -->
+<section class="white">
+  <div class="wrap">
+    <span class="eyebrow">Dúvidas</span>
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>O edital já saiu?</summary><p>Sim. O Edital nº 02/2026 para Guarda Municipal – 3ª Classe foi publicado em 11/11/2026, com a Vunesp como banca. A prova objetiva está prevista para 21 de março de 2027.</p></details>
+      <details><summary>Ainda dá tempo de me preparar?</summary><p>Sim, desde que você comece agora. São 50 questões, e boa parte do conteúdo vem de leis. Com mapas, simulados e revisão diária, você cobre tudo e ainda revisa antes da prova. O Cronograma até a Prova (bônus) mostra o que fazer em cada semana.</p></details>
+      <details><summary>E se sair uma retificação do edital?</summary><p>O conteúdo da plataforma é atualizado sem custo extra.</p></details>
+      <details><summary>O conteúdo é específico para Campinas?</summary><p>Sim. Ele segue o Anexo I do edital de Campinas, inclusive a Legislação Municipal e a Geografia de Campinas.</p></details>
+      <details><summary>Como funcionam os simulados?</summary><p>São provas no formato da Vunesp, com 50 questões de 5 alternativas e a mesma divisão por matéria do edital. Ao terminar, você vê sua nota, os acertos por matéria e a resposta comentada de cada questão.</p></details>
+      <details><summary>O que é a revisão espaçada?</summary><p>É um método de memorização em que cada assunto volta para revisão em intervalos cada vez maiores. Você responde ao cartão, diz se acertou e a plataforma agenda a próxima revisão. É o mesmo princípio do Anki, já pronto com o conteúdo do edital.</p></details>
+      <details><summary>Serve para quem está começando do zero?</summary><p>Sim. Cada mapa começa pelo conceito, em linguagem direta, e a plataforma segue a ordem do edital.</p></details>
+      <details><summary>Preciso estudar várias horas por dia?</summary><p>Não. Um mapa leva poucos minutos, e as revisões do dia costumam caber em 15 a 20 minutos. O importante é a constância.</p></details>
+      <details><summary>Preciso instalar algum aplicativo?</summary><p>Não. A plataforma funciona direto no navegador do celular, do tablet ou do computador, e o seu progresso fica salvo na sua conta.</p></details>
+      <details><summary>Como recebo o acesso?</summary><p>O login é enviado para o e-mail e o WhatsApp informados na compra, logo após a confirmação do pagamento: no Pix, em poucos minutos; no cartão, na hora. Os bônus ficam dentro da plataforma.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias para pedir o reembolso de 100% do valor.</p></details>
+    </div>
+    <div class="cta-row"><a class="btn" href="#oferta">Quero começar minha preparação</a></div>
+  </div>
+</section>
+
+</main>
+
+<!-- barra de compra fixa (só no celular) -->
+<div class="sticky" data-sticky aria-hidden="true">
+  <div class="sp"><small>Plataforma + 4 bônus</small><b>R$ 47</b></div>
+  <a class="btn" href="#oferta" tabindex="-1">Quero começar</a>
+</div>
+
+<footer>
+  <p><b>Revisa Guarda | Campinas</b></p>
+  <p style="margin-top:8px">Material de estudo independente, sem vínculo com a Prefeitura Municipal de Campinas, a Guarda Municipal de Campinas ou a Fundação Vunesp.</p>
+  <p style="margin-top:8px">© 2026 · Revisa Guarda | Campinas</p>
+</footer>
+
+<script>
+// ====== CONFIGURAÇÃO ======
+const CHECKOUT_URL = "#"; // cole aqui o link do checkout
+const PROVA = new Date("2027-03-21T08:00:00-03:00");
+
+// botões de compra
+document.querySelectorAll(".buy").forEach(a => a.href = CHECKOUT_URL);
+
+// dias até a prova
+const days = Math.max(0, Math.ceil((PROVA - new Date()) / 864e5));
+document.querySelectorAll("[data-days]").forEach(el => el.textContent = days);
+
+// espaços de imagem: mostram a imagem se o arquivo existir em /img, senão o aviso
+document.querySelectorAll(".slot").forEach(s => {
+  const [id, desc] = (s.dataset.label || "").split("|");
+  const img = new Image();
+  img.alt = desc || "";
+  img.onload = () => { s.innerHTML = ""; s.appendChild(img); s.classList.add("loaded"); };
+  img.onerror = () => { s.innerHTML = `<div class="ph"><b>${id}</b>${desc}<br><small>${s.dataset.src}</small></div>`; };
+  img.src = s.dataset.src;
+});
+
+// comparação arrastável
+document.querySelectorAll("[data-compare]").forEach(c => {
+  const r = c.querySelector("input"), top = c.querySelector(".top"), h = c.querySelector(".handle");
+  const set = v => { top.style.clipPath = `inset(0 ${100 - v}% 0 0)`; h.style.left = v + "%"; };
+  r.addEventListener("input", () => set(r.value)); set(50);
+});
+
+// abas da plataforma
+document.querySelectorAll("[data-tab]").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll("[data-tab]").forEach(x => x.setAttribute("aria-selected", x === t));
+  document.querySelectorAll("[data-panel]").forEach(p => p.classList.toggle("on", p.dataset.panel === t.dataset.tab));
+}));
+
+// demo de revisão
+const demo = document.querySelector("[data-demo]");
+demo.querySelector(".reveal").onclick = () => demo.classList.add("show");
+demo.querySelectorAll("[data-g]").forEach(b => b.onclick = () => {
+  demo.querySelector("[data-when]").textContent = b.dataset.g;
+  demo.classList.add("done");
+});
+
+// carrossel de depoimentos
+const track = document.querySelector("[data-track]");
+const step = () => (track.firstElementChild?.offsetWidth || 300) + 12;
+document.querySelector("[data-prev]").onclick = () => track.scrollBy({left: -step(), behavior: "smooth"});
+document.querySelector("[data-next]").onclick = () => track.scrollBy({left: step(), behavior: "smooth"});
+
+// módulos: botão "ver todos" (celular)
+const more = document.querySelector("[data-more]");
+more.onclick = () => { document.querySelector("[data-mods]").classList.remove("collapsed"); more.remove(); };
+
+// barra de compra fixa: aparece depois do topo e some na oferta e no rodapé
+const sticky = document.querySelector("[data-sticky]");
+const hidden = new Set();
+const io = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? hidden.add(e.target) : hidden.delete(e.target));
+  sticky.classList.toggle("on", hidden.size === 0);
+}, {threshold: 0});
+document.querySelectorAll(".hero, #oferta, .mini-offer, footer").forEach(el => io.observe(el));
+
+// módulos (do blueprint)
+const MODS = [
+  ["Língua Portuguesa",10],["Matemática",12],["Raciocínio Lógico",3],["Legislação Municipal",6],
+  ["Geografia de Campinas",5],["Estatuto Geral das Guardas Municipais",2],["Estatuto da Criança e do Adolescente",7],
+  ["Estatuto da Pessoa Idosa",5],["Código Penal · Crimes contra a Pessoa",4],["Código Penal · Crimes contra o Patrimônio",3],
+  ["Código Penal · Administração Pública",2],["Lei Maria da Penha",3],["Direitos Humanos e Igualdade Racial",4],
+  ["Código de Trânsito Brasileiro",13],["Código Tributário Nacional",1],["Sistema Único de Segurança Pública",3],
+  ["Crimes Ambientais",4],["Uso da Força",2],["Abuso de Autoridade",2],["Código de Processo Penal",3],["Controle de Armas",3]
+];
+document.querySelector("[data-mods]").innerHTML = MODS.map(([n,c],i) =>
+  `<div class="mod"><span class="num">MÓD ${String(i+1).padStart(2,"0")}</span><span class="nm">${n}</span><span class="ct">${c}<small>${c>1?"MAPAS":"MAPA"}</small></span></div>`).join("");
+</script>
+</body>
+</html>
