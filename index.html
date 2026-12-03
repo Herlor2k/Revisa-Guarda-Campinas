@@ -78,7 +78,7 @@ h3{font-size:26px;font-weight:700}
   .h-top{align-self:end}.h-bottom{align-self:start}
 }
 .brand{display:inline-flex;align-items:center;gap:10px;font-family:"Barlow Condensed";font-weight:800;font-size:20px;letter-spacing:.04em;margin-bottom:22px}
-.brand i{width:30px;height:30px;border-radius:8px;background:var(--lime);display:grid;place-items:center;color:var(--deep);font-style:normal;font-size:16px}
+.brand .logo{width:32px;height:auto;flex:0 0 auto}
 .badge{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:rgba(149,211,75,.12);border:1px solid rgba(149,211,75,.35);color:#d8f3c0;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:18px}
 .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(149,211,75,.25)}
 .hero p.sub{font-size:18px;color:#cfe3d5;margin:20px 0 28px;max-width:540px}
@@ -279,12 +279,12 @@ a,button{-webkit-tap-highlight-color:transparent}
   /* topo */
   .topbar{font-size:12px;padding:8px 12px}
   .hero{padding:24px 0 48px}
-  .brand{font-size:16px;margin-bottom:14px}.brand i{width:26px;height:26px;font-size:14px}
+  .brand{font-size:16px;margin-bottom:14px}.brand .logo{width:28px}
   .badge{font-size:11.5px;padding:6px 12px;margin-bottom:14px}
   h1{font-size:clamp(33px,10vw,42px)}
   .hero p.sub{font-size:16px;margin:14px 0 0}
   .hero-grid{gap:18px}
-  .h-media .slot{aspect-ratio:16/10}
+  .h-media .slot{aspect-ratio:16/9}
   .checks{justify-content:center;gap:6px 14px;font-size:13px;margin-top:14px}
   .countdown{display:flex;justify-content:center;margin-top:18px}
 
@@ -410,13 +410,13 @@ a,button{-webkit-tap-highlight-color:transparent}
 <section class="hero dark">
   <div class="wrap hero-grid">
     <div class="h-top">
-      <div class="brand"><i>▤</i> REVISA GUARDA | CAMPINAS</div>
+      <div class="brand"><svg class="logo" viewBox="0 0 100 114" aria-hidden="true"><path d="M50 3 L93 18 V52 C93 80 74 101 50 111 C26 101 7 80 7 52 V18 Z" fill="#064B28" stroke="#95D34B" stroke-width="5"/><path d="M50 14 L83 25.5 V52 C83 74 68.5 91 50 99 C31.5 91 17 74 17 52 V25.5 Z" fill="none" stroke="#95D34B" stroke-width="1.6" opacity=".7"/><text x="50" y="66" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="38" fill="#fff" letter-spacing="1">RG</text><path d="M50 22 l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="#95D34B"/><path d="M30 80 q20 10 40 0" fill="none" stroke="#95D34B" stroke-width="2.4" stroke-linecap="round"/></svg> REVISA GUARDA | CAMPINAS</div>
       <div class="badge"><span class="dot"></span> Guarda Municipal – 3ª Classe · Edital nº 02/2026</div>
       <h1>Domine os assuntos da prova da <span class="hl">GCM de Campinas</span> e garanta uma das 100 vagas que pagam <span class="hl">R$ 5.946,73 por mês</span></h1>
       <p class="sub">Todo o conteúdo do edital numa <b>plataforma de estudos</b>: aprenda com mapas mentais, faça <b>simulados com nota no padrão Vunesp</b> e revise no momento certo para não esquecer.</p>
     </div>
     <div class="h-media">
-      <div class="slot contain" data-src="img/01-hero-mockup.webp" style="--ar:4/3" data-label="IMG 01|Mockup da plataforma em notebook, celular e tablet, com a marca Revisa Guarda | Campinas. Fundo transparente."></div>
+      <div class="slot contain" data-src="img/01-hero-mockup.webp" style="--ar:16/9" data-label="IMG 01|Plataforma Revisa Guarda aberta no notebook, no tablet e no celular."></div>
     </div>
     <div class="h-bottom">
       <a class="btn" href="#oferta">Quero começar minha preparação</a>
@@ -438,8 +438,8 @@ a,button{-webkit-tap-highlight-color:transparent}
     <p class="lead">Arraste e compare.</p>
 
     <div class="compare" data-compare>
-      <div class="base"><div class="slot" data-src="img/03-plataforma-mapa.webp" style="--ar:4/5" data-label="IMG 03|O mesmo trecho da Lei 13.022/2014 na plataforma, como mapa mental verde, em blocos e cores."></div></div>
-      <div class="layer top"><div class="slot" data-src="img/02-apostila.webp" style="--ar:4/5" data-label="IMG 02|Página de apostila com a Lei 13.022/2014 (Estatuto das Guardas) em texto corrido, cinza e cansativo."></div></div>
+      <div class="base"><div class="slot" data-src="img/03-plataforma-mapa.webp" style="--ar:4/5" data-label="IMG 03|Os artigos 90 a 97 do ECA na plataforma, como mapa mental em blocos e cores."></div></div>
+      <div class="layer top"><div class="slot" data-src="img/02-apostila.webp" style="--ar:4/5" data-label="IMG 02|Os artigos 90 a 95 do ECA numa página de apostila, em texto corrido."></div></div>
       <span class="tag l">APOSTILA TRADICIONAL</span>
       <span class="tag r">REVISA GUARDA</span>
       <div class="handle"></div>
@@ -469,8 +469,8 @@ a,button{-webkit-tap-highlight-color:transparent}
 
     <div class="panel on" data-panel="0">
       <div class="shots two">
-        <div class="slot" data-src="img/04-tela-conteudo.webp" style="--ar:9/16" data-label="IMG 04|Tela do celular: lista dos 21 módulos com barra de progresso."></div>
-        <div class="slot" data-src="img/05-tela-mapa.webp" style="--ar:9/16" data-label="IMG 05|Tela do celular: um mapa mental aberto (ex.: Estatuto das Guardas)."></div>
+        <div class="slot" data-src="img/04-tela-conteudo.webp" style="--ar:383/832" data-label="IMG 04|Tela do celular: os 21 módulos do edital com a barra de progresso."></div>
+        <div class="slot" data-src="img/05-tela-mapa.webp" style="--ar:383/832" data-label="IMG 05|Tela do celular: mapa mental do ECA aberto na plataforma."></div>
       </div>
       <div>
         <h3>Todo o Anexo I, organizado</h3>
@@ -485,8 +485,8 @@ a,button{-webkit-tap-highlight-color:transparent}
 
     <div class="panel" data-panel="1">
       <div class="shots two">
-        <div class="slot" data-src="img/06-tela-simulado.webp" style="--ar:9/16" data-label="IMG 06|Tela do celular: questão de simulado com 5 alternativas (A a E) e cronômetro."></div>
-        <div class="slot" data-src="img/07-tela-resultado.webp" style="--ar:9/16" data-label="IMG 07|Tela do celular: resultado do simulado com nota e acertos por matéria."></div>
+        <div class="slot" data-src="img/06-tela-simulado.webp" style="--ar:383/832" data-label="IMG 06|Tela do celular: página de simulados no formato da prova da Vunesp."></div>
+        <div class="slot" data-src="img/07-tela-resultado.webp" style="--ar:383/832" data-label="IMG 07|Tela do celular: nota prevista e desempenho por matéria."></div>
       </div>
       <div>
         <h3>Treine como vai ser no dia</h3>
@@ -501,8 +501,8 @@ a,button{-webkit-tap-highlight-color:transparent}
 
     <div class="panel" data-panel="2">
       <div class="shots two">
-        <div class="slot" data-src="img/08-tela-revisao.webp" style="--ar:9/16" data-label="IMG 08|Tela do celular: cartão de revisão com pergunta e botões Errei / Difícil / Bom / Fácil."></div>
-        <div class="slot" data-src="img/09-tela-agenda.webp" style="--ar:9/16" data-label="IMG 09|Tela do celular: painel 'Revisões de hoje' com a contagem de cartões por matéria."></div>
+        <div class="slot" data-src="img/08-tela-revisao.webp" style="--ar:383/832" data-label="IMG 08|Tela do celular: revisões de hoje, com a contagem por matéria."></div>
+        <div class="slot" data-src="img/09-tela-agenda.webp" style="--ar:383/832" data-label="IMG 09|Tela do celular: desempenho por matéria e calendário de constância nos estudos."></div>
       </div>
       <div>
         <h3>Repetição espaçada: nunca mais esqueça</h3>
@@ -540,10 +540,10 @@ a,button{-webkit-tap-highlight-color:transparent}
     <h2>Estude onde estiver</h2>
     <p class="lead">A plataforma abre no navegador do celular, do tablet ou do computador. Não precisa instalar nada, e o seu progresso fica salvo.</p>
     <div class="where">
-      <figure><div class="slot" data-src="img/10-uso-onibus.webp" style="--ar:4/5" data-label="IMG 10|Pessoa revisando cartões no celular dentro do ônibus."></div><figcaption>No celular, no caminho do trabalho</figcaption></figure>
-      <figure><div class="slot" data-src="img/11-uso-tablet.webp" style="--ar:4/5" data-label="IMG 11|Tablet no colo, no sofá, com um mapa mental aberto."></div><figcaption>No tablet, no conforto de casa</figcaption></figure>
-      <figure><div class="slot" data-src="img/12-uso-almoco.webp" style="--ar:4/5" data-label="IMG 12|Notebook com um simulado aberto ao lado de uma marmita, no intervalo do almoço."></div><figcaption>No intervalo do almoço</figcaption></figure>
-      <figure><div class="slot" data-src="img/13-uso-noite.webp" style="--ar:4/5" data-label="IMG 13|Pessoa à noite, depois do trabalho, estudando no computador com luz de mesa."></div><figcaption>À noite, depois do trabalho</figcaption></figure>
+      <figure><div class="slot" data-src="img/10-uso-onibus.webp" style="--ar:9/16" data-label="IMG 10|Pessoa revisando cartões no celular dentro do ônibus."></div><figcaption>No celular, no caminho do trabalho</figcaption></figure>
+      <figure><div class="slot" data-src="img/11-uso-tablet.webp" style="--ar:9/16" data-label="IMG 11|Tablet no colo, no sofá, com um mapa mental aberto."></div><figcaption>No tablet, no conforto de casa</figcaption></figure>
+      <figure><div class="slot" data-src="img/12-uso-almoco.webp" style="--ar:9/16" data-label="IMG 12|Notebook com um simulado aberto ao lado de uma marmita, no intervalo do almoço."></div><figcaption>No intervalo do almoço</figcaption></figure>
+      <figure><div class="slot" data-src="img/13-uso-noite.webp" style="--ar:9/16" data-label="IMG 13|Pessoa à noite, depois do trabalho, estudando no computador com luz de mesa."></div><figcaption>À noite, depois do trabalho</figcaption></figure>
     </div>
   </div>
 </section>
@@ -609,28 +609,28 @@ a,button{-webkit-tap-highlight-color:transparent}
     <h2>E você ainda leva <span class="hl">4 bônus</span></h2>
     <div class="bonus">
       <div class="bcard">
-        <div class="slot" data-src="img/18-bonus-1.webp" style="--ar:3/4" data-label="IMG 18|Capa do bônus 01: Atualização por Retificação."></div>
+        <div class="slot" data-src="img/18-bonus-1.webp" style="--ar:4/5" data-label="IMG 18|Capa do bônus 01: Atualização por Retificação."></div>
         <span class="tagb">BÔNUS 01</span>
         <h3>Atualização por Retificação</h3>
         <p>Se a Vunesp publicar uma retificação do edital, o conteúdo da plataforma é atualizado. Você não paga nada a mais.</p>
         <div class="pr">De <s>R$ 47</s> por <b>GRÁTIS</b></div>
       </div>
       <div class="bcard">
-        <div class="slot" data-src="img/19-bonus-2.webp" style="--ar:3/4" data-label="IMG 19|Capa do bônus 02: Cronograma até a Prova."></div>
+        <div class="slot" data-src="img/19-bonus-2.webp" style="--ar:4/5" data-label="IMG 19|Capa do bônus 02: Cronograma até a Prova."></div>
         <span class="tagb">BÔNUS 02</span>
         <h3>Cronograma até a Prova</h3>
         <p>O que estudar em cada semana até 21 de março, pensado para quem tem pouco tempo por dia.</p>
         <div class="pr">De <s>R$ 37</s> por <b>GRÁTIS</b></div>
       </div>
       <div class="bcard">
-        <div class="slot" data-src="img/20-bonus-3.webp" style="--ar:3/4" data-label="IMG 20|Capa do bônus 03: 97 Mapas em PDF para Imprimir."></div>
+        <div class="slot" data-src="img/20-bonus-3.webp" style="--ar:4/5" data-label="IMG 20|Capa do bônus 03: 97 Mapas em PDF para Imprimir."></div>
         <span class="tagb">BÔNUS 03</span>
         <h3>97 Mapas em PDF para Imprimir</h3>
         <p>Todos os mapas mentais em A4, para imprimir, colar na parede e revisar longe da tela.</p>
         <div class="pr">De <s>R$ 47</s> por <b>GRÁTIS</b></div>
       </div>
       <div class="bcard">
-        <div class="slot" data-src="img/21-bonus-4.webp" style="--ar:3/4" data-label="IMG 21|Capa do bônus 04: Raio-X da Vunesp."></div>
+        <div class="slot" data-src="img/21-bonus-4.webp" style="--ar:4/5" data-label="IMG 21|Capa do bônus 04: Raio-X da Vunesp."></div>
         <span class="tagb">BÔNUS 04</span>
         <h3>Raio-X da Vunesp</h3>
         <p>Como a banca costuma cobrar cada assunto, as pegadinhas mais comuns e como ganhar tempo nas 3 horas de prova.</p>
@@ -648,7 +648,7 @@ a,button{-webkit-tap-highlight-color:transparent}
     <div class="offer">
       <div class="ribbon">OFERTA DE LANÇAMENTO · GCM CAMPINAS 2027</div>
       <div class="in">
-        <div class="slot contain" data-src="img/22-oferta-kit.webp" style="--ar:16/10" data-label="IMG 22|Mockup completo: plataforma em notebook e celular + as 4 capas dos bônus."></div>
+        <div class="slot contain" data-src="img/22-oferta-kit.webp" style="--ar:16/10" data-label="IMG 22|A plataforma no notebook, no tablet e no celular, com as capas dos 4 bônus."></div>
         <h4>O que você recebe:</h4>
         <ul>
           <li><span>Plataforma Revisa Guarda: 21 módulos e 97 mapas</span></li>
