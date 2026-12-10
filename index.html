@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revisa Guarda | Campinas — Plataforma de estudos para a Guarda Municipal de Campinas</title>
 <meta name="description" content="Todo o conteúdo do Edital nº 02/2026 da Guarda Municipal de Campinas numa plataforma: estude, faça simulados com nota e revise no tempo certo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-58 -57 540 540'%3E%3Crect x='-58' y='-57' width='540' height='540' rx='120' fill='%2306301b'/%3E%3Cpath fill='%23B0EC2E' d='M40 17C95.8 42 192.4 69.2 212 133C230.5 69.6 329.8 40.4 384 17L384 204C324.3 240.2 268.6 283.2 212 324C159.8 283.6 102.6 249 40 227ZM84 80.5C126 98.8 169.1 117.4 205 146.5L212 237L219 146.5C254.4 117.2 296.7 97.7 339 80.5L339 173C293.4 199.3 252.8 234.2 212 267.5C173.1 237.1 129.3 214.6 84 195.5ZM84 254C89.9 267.4 99.1 279.3 109 290L212 359.5L315 289.5C325.7 279.4 332.9 265.8 340 253L340 322L212 409.5L84 322Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&text=RevisaGuardaCAMPINAS&display=swap" rel="stylesheet">
 <style>
 :root{
   --deep:#06301b;      /* fundo escuro */
@@ -77,8 +79,12 @@ h3{font-size:26px;font-weight:700}
   .hero-grid{grid-template-columns:1.05fr .95fr;grid-template-areas:"top media" "bottom media";column-gap:36px;row-gap:0}
   .h-top{align-self:end}.h-bottom{align-self:start}
 }
-.brand{display:inline-flex;align-items:center;gap:10px;font-family:"Barlow Condensed";font-weight:800;font-size:20px;letter-spacing:.04em;margin-bottom:22px}
-.brand .logo{width:32px;height:auto;flex:0 0 auto}
+.brand{display:block;margin-bottom:22px;font-size:27px}
+.logo-rg{display:inline-flex;align-items:center;gap:.37em;font-family:"Montserrat","Inter",sans-serif;font-weight:600;line-height:1;color:#fff;white-space:nowrap;text-transform:none;letter-spacing:0}
+.logo-rg svg{height:1.62em;width:auto;flex:0 0 auto;display:block}
+.logo-rg b,.logo-rg small{display:block;font-family:inherit}
+.logo-rg b{font-weight:600;letter-spacing:-.01em}
+.logo-rg small{font-size:.485em;font-weight:700;letter-spacing:.06em;color:#B0EC2E;margin-top:.3em}
 .badge{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:rgba(149,211,75,.12);border:1px solid rgba(149,211,75,.35);color:#d8f3c0;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:18px}
 .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(149,211,75,.25)}
 .hero p.sub{font-size:18px;color:#cfe3d5;margin:20px 0 28px;max-width:540px}
@@ -283,7 +289,7 @@ a,button{-webkit-tap-highlight-color:transparent}
   /* topo */
   .topbar{font-size:12px;padding:8px 12px}
   .hero{padding:24px 0 48px}
-  .brand{font-size:16px;margin-bottom:14px}.brand .logo{width:28px}
+  .brand{font-size:23px;margin-bottom:16px}
   .badge{font-size:11.5px;padding:6px 12px;margin-bottom:14px}
   h1{font-size:clamp(33px,10vw,42px)}
   .hero p.sub{font-size:16px;margin:14px 0 0}
@@ -435,7 +441,7 @@ src="https://www.facebook.com/tr?id=1698055712044909&ev=PageView&noscript=1"
 <section class="hero dark">
   <div class="wrap hero-grid">
     <div class="h-top">
-      <div class="brand"><svg class="logo" viewBox="0 0 100 114" aria-hidden="true"><path d="M50 3 L93 18 V52 C93 80 74 101 50 111 C26 101 7 80 7 52 V18 Z" fill="#064B28" stroke="#95D34B" stroke-width="5"/><path d="M50 14 L83 25.5 V52 C83 74 68.5 91 50 99 C31.5 91 17 74 17 52 V25.5 Z" fill="none" stroke="#95D34B" stroke-width="1.6" opacity=".7"/><text x="50" y="66" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="38" fill="#fff" letter-spacing="1">RG</text><path d="M50 22 l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="#95D34B"/><path d="M30 80 q20 10 40 0" fill="none" stroke="#95D34B" stroke-width="2.4" stroke-linecap="round"/></svg> REVISA GUARDA | CAMPINAS</div>
+      <div class="brand"><span class="logo-rg"><svg viewBox="40 17 344 392.5" aria-hidden="true"><path fill="#B0EC2E" d="M40 17C95.8 42 192.4 69.2 212 133C230.5 69.6 329.8 40.4 384 17L384 204C324.3 240.2 268.6 283.2 212 324C159.8 283.6 102.6 249 40 227ZM84 80.5C126 98.8 169.1 117.4 205 146.5L212 237L219 146.5C254.4 117.2 296.7 97.7 339 80.5L339 173C293.4 199.3 252.8 234.2 212 267.5C173.1 237.1 129.3 214.6 84 195.5ZM84 254C89.9 267.4 99.1 279.3 109 290L212 359.5L315 289.5C325.7 279.4 332.9 265.8 340 253L340 322L212 409.5L84 322Z"/></svg><span><b>Revisa Guarda</b><small>CAMPINAS</small></span></span></div>
       <div class="badge"><span class="dot"></span> Guarda Municipal – 3ª Classe · Edital nº 02/2026</div>
       <h1>Domine os assuntos da prova da <span class="hl">GCM de Campinas</span> e garanta uma das 100 vagas que pagam <span class="hl">R$ 5.946,73 por mês</span></h1>
       <p class="sub">Todo o conteúdo do edital numa <b>plataforma de estudos</b>: aprenda com mapas mentais, faça <b>simulados com nota no padrão Vunesp</b> e revise no momento certo para não esquecer.</p>
