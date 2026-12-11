@@ -215,6 +215,7 @@ h3{font-size:26px;font-weight:700}
 .price .from s{color:#b83b3b}
 .price .big{font-family:"Barlow Condensed";font-weight:800;color:var(--deep2);font-size:96px;line-height:1;display:flex;justify-content:center;align-items:flex-start;gap:6px}
 .price .big small{font-size:32px;margin-top:14px}
+.price .big small.cents{font-size:44px;margin:6px 0 0 -4px}
 .price .inst{font-size:15px;color:var(--muted)}
 .offer .deliv{text-align:center;font-size:14px;color:var(--muted);margin-top:14px}
 
@@ -251,6 +252,7 @@ h3{font-size:26px;font-weight:700}
 .mini-offer .lbl{font-family:"Barlow Condensed";font-weight:800;letter-spacing:.08em;color:var(--lime)}
 .mini-offer .p{font-family:"Barlow Condensed";font-weight:800;font-size:72px;line-height:1;margin:6px 0 16px}
 .mini-offer .p small{font-size:28px;vertical-align:top}
+.mini-offer .p small.cents{font-size:36px;vertical-align:top;margin-left:-2px}
 .mini-offer ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#cfe3d5;margin-top:16px}
 .mini-offer li::before{content:"✓ ";color:var(--lime)}
 
@@ -707,7 +709,7 @@ src="https://www.facebook.com/tr?id=1698055712044909&ev=PageView&noscript=1"
         <div class="chips"><span>Acesso imediato</span><span>Sem mensalidade</span><span>Garantia de 7 dias</span></div>
         <div class="price">
           <div class="from">De <s>R$ 197</s> por só</div>
-          <div class="big"><small>R$</small>47</div>
+          <div class="big"><small>R$</small>27<small class="cents">,90</small></div>
           <div class="inst">pagamento único, sem mensalidade</div>
         </div>
         <a class="btn block buy" href="#">Quero sair na frente da concorrência</a>
@@ -771,7 +773,7 @@ src="https://www.facebook.com/tr?id=1698055712044909&ev=PageView&noscript=1"
 
     <div class="mini-offer">
       <div class="lbl">PLATAFORMA + 4 BÔNUS</div>
-      <div class="p"><small>R$</small>47</div>
+      <div class="p"><small>R$</small>27<small class="cents">,90</small></div>
       <a class="btn block buy" href="#">Quero sair na frente agora</a>
       <ul><li>Acesso imediato</li><li>Pagamento único</li><li>Garantia de 7 dias</li></ul>
     </div>
@@ -804,7 +806,7 @@ src="https://www.facebook.com/tr?id=1698055712044909&ev=PageView&noscript=1"
 
 <!-- barra de compra fixa (só no celular) -->
 <div class="sticky" data-sticky aria-hidden="true">
-  <div class="sp"><small>Plataforma + 4 bônus</small><b>R$ 47</b></div>
+  <div class="sp"><small>Plataforma + 4 bônus</small><b>R$ 27,90</b></div>
   <a class="btn" href="#oferta" tabindex="-1">Quero começar</a>
 </div>
 
